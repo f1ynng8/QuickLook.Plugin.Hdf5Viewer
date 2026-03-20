@@ -2,7 +2,10 @@
 
 # QuickLook.Plugin.Hdf5Viewer
 
-This plugin illustrates the development process of [QuickLook](https://github.com/QL-Win/QuickLook).
+This plugin makes [QuickLook](https://github.com/QL-Win/QuickLook) preview HDF5 files on Windows.
+<p align="center">
+  <img src="./Resources/preview.png" alt="preview" width="700" align="top" />
+</p>
 
 ## Try out
 
