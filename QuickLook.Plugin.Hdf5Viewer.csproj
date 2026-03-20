@@ -2,8 +2,8 @@
     <PropertyGroup>
         <OutputType>Library</OutputType>
         <TargetFramework>net462</TargetFramework>
-        <RootNamespace>QuickLook.Plugin.HelloWorld</RootNamespace>
-        <AssemblyName>QuickLook.Plugin.HelloWorld</AssemblyName>
+        <RootNamespace>QuickLook.Plugin.Hdf5Viewer</RootNamespace>
+        <AssemblyName>QuickLook.Plugin.Hdf5Viewer</AssemblyName>
 	    <Platforms>AnyCPU;x64</Platforms>
 	    <UseWPF>true</UseWPF>
 	    <UseWindowsForms>true</UseWindowsForms>
@@ -13,7 +13,6 @@
 	    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
 	    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
 	    <DebugType>full</DebugType>
-	    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
     </PropertyGroup>
 
     <PropertyGroup Condition="'$(Configuration)' == 'Debug'">
@@ -45,4 +44,12 @@
     <ItemGroup>
         <ProjectReference Include="QuickLook.Common\QuickLook.Common.csproj" />
     </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="PureHDF" Version="1.0.1" />
+    </ItemGroup>
+
+    <PropertyGroup>
+        <PreBuildEvent>powershell -file "$(MSBuildProjectDirectory)\Scripts\update-version.ps1"</PreBuildEvent>
+    </PropertyGroup>
 </Project>
